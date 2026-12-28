@@ -16,4 +16,4 @@ Hi there!! Welcome to **Rey's Notes**! This is a place where I store  projects a
 </div>
 
 ## 1. Version Control and CI/CD Pipelines
-* **[Github Actions](/home/rei-nux/Documents/Random_Shi/git-actions)**
+* **[Github Actions](git-actions)**
